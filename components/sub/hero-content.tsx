@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { SparklesIcon } from "@heroicons/react/24/solid";
 import { FaCode, FaGamepad, FaLaptopCode } from "react-icons/fa";
-
+import { assetPath } from "@/lib/asset-path";
 export const HeroContent = () => (
   <section className="hero-content relative z-10 mx-auto flex min-h-[760px] w-full max-w-7xl flex-col items-center justify-center gap-12 px-6 pb-24 pt-32 md:flex-row md:px-12 lg:px-20">
     <div className="flex w-full flex-col justify-center gap-6 text-center md:w-3/5 md:text-left">
@@ -32,13 +32,13 @@ export const HeroContent = () => (
       <div className="profile-frame relative aspect-[4/5] w-full max-w-[350px] overflow-hidden rounded-[2rem] border border-red-400/35 bg-[#100609] shadow-[0_0_70px_rgba(220,20,50,.22),inset_0_0_35px_rgba(239,35,60,.08)]">
         <div className="pointer-events-none absolute -inset-8 z-20 rounded-[2.5rem] border border-red-500/10" />
         <Image
-          src="/profile/dinesh-panigrahi.webp"
-          alt="Portrait of Dinesh Panigrahi"
-          fill
-          priority
-          sizes="(max-width: 768px) 80vw, 350px"
-          className="object-cover object-[center_48%]"
-        />
+  src={assetPath("/profile/dinesh-panigrahi.webp")}
+  alt="Portrait of Dinesh Panigrahi"
+  fill
+  priority
+  sizes="(max-width: 768px) 80vw, 350px"
+  className="object-cover object-[center_48%]"
+/>
         <div className="profile-photo-tint absolute inset-0 z-10" />
         <div className="absolute inset-x-0 bottom-0 z-20 bg-gradient-to-t from-[#080506]/85 via-[#080506]/48 to-transparent px-6 pb-6 pt-20">
           <p className="text-[10px] font-semibold tracking-[0.32em] text-red-300">PLAYER PROFILE</p>

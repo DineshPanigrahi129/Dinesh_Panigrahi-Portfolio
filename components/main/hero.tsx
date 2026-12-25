@@ -1,5 +1,5 @@
 import { HeroContent } from "@/components/sub/hero-content";
-
+import { assetPath } from "@/lib/asset-path";
 export const Hero = () => {
   return (
     <div className="hero-scene relative isolate min-h-[760px] w-full overflow-hidden">
