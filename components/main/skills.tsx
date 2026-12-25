@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { SkillText } from "@/components/sub/skill-text";
 import { ScrollReveal } from "@/components/sub/scroll-reveal";
-
+import { assetPath } from "@/lib/asset-path";
 type Skill = { name: string; icon: string };
 
 const skillGroups: { title: string; description: string; skills: Skill[] }[] = [
@@ -80,7 +80,11 @@ export const Skills = () => (
   <section id="skills" className="relative mx-auto w-full max-w-7xl scroll-mt-24 overflow-hidden px-6 py-24 sm:px-10">
     <div className="pointer-events-none absolute inset-0 -z-10 opacity-[0.12]">
       <video className="red-tinted-video h-full w-full object-cover" preload="none" playsInline loop muted autoPlay aria-hidden="true">
-        <source src="/videos/skills-bg.webm" type="video/webm" />
+        
+        <source
+  src={assetPath("/videos/skills-bg.webm")}
+  type="video/webm"
+/>
       </video>
     </div>
     <ScrollReveal>
@@ -100,7 +104,13 @@ export const Skills = () => (
               {group.skills.map((skill) => (
                 <div key={skill.name} className="skill-icon-card group flex flex-col items-center justify-center gap-2 rounded-xl px-2 py-3 text-center">
                   <div className="flex h-10 w-10 items-center justify-center">
-                    <Image src={`/skills/${skill.icon}`} width={40} height={40} alt={`${skill.name} icon`} className="h-9 w-9 object-contain transition duration-300 group-hover:scale-110" />
+                    <Image
+  src={assetPath(`/skills/${skill.icon}`)}
+  width={40}
+  height={40}
+  alt={`${skill.name} icon`}
+  className="h-9 w-9 object-contain transition duration-300 group-hover:scale-110"
+/>
                   </div>
                   <span className="text-xs font-semibold tracking-wide text-gray-200 transition group-hover:text-red-100">{skill.name}</span>
                 </div>

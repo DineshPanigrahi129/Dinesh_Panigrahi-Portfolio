@@ -1,6 +1,6 @@
 import { FaBolt, FaCodeBranch, FaLightbulb } from "react-icons/fa";
 import { ScrollReveal } from "@/components/sub/scroll-reveal";
-
+import { assetPath } from "@/lib/asset-path";
 const principles = [
   { icon: FaLightbulb, title: "Stay curious", text: "Explore ideas and technologies." },
   { icon: FaCodeBranch, title: "Build things", text: "Turn concepts into working projects." },
@@ -10,7 +10,10 @@ const principles = [
 export const Encryption = () => (
   <section className="relative isolate flex min-h-[440px] w-full items-center justify-center overflow-hidden px-6 py-24">
     <video loop muted autoPlay playsInline preload="none" aria-hidden="true" className="red-tinted-video absolute inset-0 -z-20 h-full w-full object-cover opacity-[0.16]">
-      <source src="/videos/encryption-bg.webm" type="video/webm" />
+      <source
+  src={assetPath("/videos/encryption-bg.webm")}
+  type="video/webm"
+/>
     </video>
     <div className="absolute inset-0 -z-10 bg-gradient-to-b from-[#050506] via-[#18090d]/95 to-[#050506]" />
     <div className="max-w-4xl text-center">

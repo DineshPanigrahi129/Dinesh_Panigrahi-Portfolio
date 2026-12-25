@@ -12,7 +12,10 @@ export const Hero = () => {
         aria-hidden="true"
         className="red-tinted-video pointer-events-none absolute inset-0 z-0 h-full w-full rotate-180 object-cover opacity-50"
       >
-        <source src="/videos/blackhole.webm" type="video/webm" />
+        <source
+  src={assetPath("/videos/blackhole.webm")}
+  type="video/webm"
+/>
       </video>
       <div className="hero-anime-overlay pointer-events-none absolute inset-0 z-[1]" />
       <div className="manga-speedlines pointer-events-none absolute inset-0 z-[2]" />
